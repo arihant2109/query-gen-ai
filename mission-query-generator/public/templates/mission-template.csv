@@ -1,0 +1,15 @@
+sheet,mission
+Mission ID,Mission Name,Assigned Role,Reviewer Role,Type,Config ID,Start Day,End Day,Program ID,Base ID
+101,Health Check,UPCM,BPC,Survey,1,0,5,10,100
+102,Maternal Health Outreach,BHW,PHO,Survey,1,0,7,10,101
+
+sheet,questions
+Question ID,Question Text,Type,Is Required,Section,Order
+1001,How many households were visited?,NUMBER,true,General,1
+1002,Did the beneficiary receive supplements?,SINGLE_SELECT,true,General,2
+
+sheet,options
+Question ID,Option ID,Option Text,Order,Score
+1002,1,Yes,1,10
+1002,2,No,2,0
+
